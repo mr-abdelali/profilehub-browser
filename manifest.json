@@ -1,7 +1,24 @@
 {
   "schema": 1,
-  "latest": "151.0.7922.108",
+  "latest": "158.0.8127.107",
   "versions": [
+    {
+      "version": "158.0.8127.107",
+      "date": "2026-12-26",
+      "notes": "Clearcote 158.0.8127.107 (Chromium 158). Passed the automatic browser check.",
+      "assets": [
+        {
+          "platform": "win32-x64",
+          "file": "clearcote-158.0.8127.107-windows-x64.zip",
+          "url": "https://github.com/mr-abdelali/profilehub-browser/releases/download/158.0.8127.107/clearcote-158.0.8127.107-windows-x64.zip",
+          "mirrors": [
+            "https://github.com/clearcotelabs/clearcote-browser/releases/download/v0.1.0-pre.27/clearcote-158.0.8127.107-windows-x64.zip"
+          ],
+          "sha256": "29f76d1b510ab728084f69bff1e0679b3e5ca57a86c4c245c3fc34d7f10d206e",
+          "size": 218540814
+        }
+      ]
+    },
     {
       "version": "151.0.7922.108",
       "date": "2026-10-29",
