@@ -1,7 +1,24 @@
 {
   "schema": 1,
-  "latest": "158.0.8127.107",
+  "latest": "159.0.8154.112",
   "versions": [
+    {
+      "version": "159.0.8154.112",
+      "date": "2026-12-31",
+      "notes": "Clearcote 159.0.8154.112 (Chromium 159). Passed the automatic browser check.",
+      "assets": [
+        {
+          "platform": "win32-x64",
+          "file": "clearcote-159.0.8154.112-windows-x64.zip",
+          "url": "https://github.com/mr-abdelali/profilehub-browser/releases/download/159.0.8154.112/clearcote-159.0.8154.112-windows-x64.zip",
+          "mirrors": [
+            "https://github.com/clearcotelabs/clearcote-browser/releases/download/v0.1.0-pre.28/clearcote-159.0.8154.112-windows-x64.zip"
+          ],
+          "sha256": "7d06048bf58744cee9be9ef9141f72c44034592a148f6a1c5fb4500a9be61cb1",
+          "size": 219892271
+        }
+      ]
+    },
     {
       "version": "158.0.8127.107",
       "date": "2026-12-26",
@@ -33,23 +50,6 @@
           ],
           "sha256": "a3e3455c4c2da6187c9224563d99651a0cfd1a2bac5f70c2f9a19366c4c541cd",
           "size": 204317302
-        }
-      ]
-    },
-    {
-      "version": "150.0.7871.186",
-      "date": "2026-10-15",
-      "notes": "fingerprint-chromium 150.0.7871.186 (Chromium 150). Passed the automatic browser check.",
-      "assets": [
-        {
-          "platform": "win32-x64",
-          "file": "ungoogled-chromium_150.0.7871.186-1.1_windows_x64.zip",
-          "url": "https://github.com/mr-abdelali/profilehub-browser/releases/download/150.0.7871.186/ungoogled-chromium_150.0.7871.186-1.1_windows_x64.zip",
-          "mirrors": [
-            "https://github.com/adryfish/fingerprint-chromium/releases/download/150.0.7871.186/ungoogled-chromium_150.0.7871.186-1.1_windows_x64.zip"
-          ],
-          "sha256": "4d549c326e51ebbabf562fd365eb5380d9d4a81200da2c60f075c688d9a77e03",
-          "size": 193743241
         }
       ]
     }
